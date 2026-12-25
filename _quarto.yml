@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - gpx/
+    - photos/
+    - assets/
+
+website:
+  title: "Salher to Indrai"
+  navbar:
+    background: "#231e19"
+    left:
+      - text: "Trek plan"
+        href: index.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: assets/trek.css
+    page-layout: full
+    toc: true
+    toc-location: right
+    toc-title: "On this page"
+    include-in-header: assets/head.html
+    include-after-body: assets/scripts.html

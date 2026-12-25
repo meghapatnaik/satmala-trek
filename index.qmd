@@ -1,0 +1,105 @@
+---
+title: "Salher to Indrai: a ten-day fort trek"
+subtitle: "Two days on Salher and Salota in Baglan, then eight days east along the Satmala range in Nashik district, Maharashtra."
+title-block-banner: photos/salher_02.jpg
+title-block-banner-color: white
+---
+
+```{=html}
+<div class="figs">
+  <div><b>10</b><span>days</span></div>
+  <div><b>~72 km</b><span>on foot</span></div>
+  <div><b>~5,100 m</b><span>of climbing</span></div>
+  <div><b>12</b><span>forts and hills</span></div>
+</div>
+```
+
+## The route
+
+Select a day to zoom in and see its height profile. Use the layer button at the top right of the map to switch between terrain, street map and satellite.
+
+```{=html}
+<div class="days" id="daybtns" role="group" aria-label="Show a day"></div>
+<div id="map" role="region" aria-label="Map of the route"></div>
+<div class="dayinfo">
+  <div><h3 id="dtitle">All ten days</h3><p id="dtext">Select a day to zoom in and see its height profile.</p></div>
+  <svg id="prof" role="img" aria-label="Height profile"></svg>
+</div>
+```
+
+## Day by day
+
+Distances, climbs and walking times are the route planner's estimates. Walking times leave out breaks, time to explore each fort and the extra time a full pack takes. Select a row to see that day on the map.
+
+<!-- EDIT ME: change any cell, keep the columns in this order. The map reads this table. -->
+
+| Day | From | To | Distance (km) | Climb (m) | Walking (h) | Notes |
+|----:|------|----|-------------:|----------:|:-----------:|-------|
+| 1 | Waghambe | Salher | 4.4 | 747 | 2–2.5 | A steady climb from Waghambe village to the summit. |
+| 2 | Waghambe | Salota and Salher | 6.4 | 749 | 2.5–3 | Up to the col, around Salota, then on to Salher. |
+| 3 | Saptashrungi Gad | Markandeya | 2.7 | 353 | 1.5–2 | After the drive from Salher, a short climb from the temple village. |
+| 4 | Markandeya | Jawlya | 5.4 | 381 | 2.5–3 | Down to the road, across, and back up to Jawlya. |
+| 5 | Jawlya | Dhodap | 11.3 | 616 | 4.5–5 | Past Rawlya and along the valley, with a steep last climb to Dhodap. |
+| 6 | Dhodap | Kanchana | 11.1 | 777 | 4.5–5 | The biggest day of climbing, via Handa Dongar. |
+| 7 | Kanchana | Koldher | 9.6 | 503 | 4–4.5 | Across the NH752G highway to Koldher. |
+| 8 | Koldher | Rajdher | 8.0 | 477 | 3–3.5 | Round the valley and up to Rajdher. |
+| 9 | Rajdher | Indrai | 7.1 | 479 | 3–3.5 | Down and across to just below Indrai. |
+| 10 | Indrai | The road | 6.3 | 61 | 2–2.5 | Mostly downhill, about 600 m, to the road. |
+
+: The plan {#tbl-days}
+
+## The forts
+
+In walking order. Free photos have been found for seven of the twelve stops so far.
+
+```{=html}
+<div id="forts"></div>
+```
+
+## Offline map for your phone
+
+**Download:** [All days (GPX)](gpx/satmala_trek_all_days.gpx){.btn .btn-warning} · one day at a time:
+[1](gpx/day01.gpx) · [2](gpx/day02.gpx) · [3](gpx/day03.gpx) · [4](gpx/day04.gpx) · [5](gpx/day05.gpx) ·
+[6](gpx/day06.gpx) · [7](gpx/day07.gpx) · [8](gpx/day08.gpx) · [9](gpx/day09.gpx) · [10](gpx/day10.gpx)
+
+Load it before you go:
+
+1. Install [Organic Maps](https://organicmaps.app/) or [OsmAnd](https://osmand.net/). Both are free and work without signal, on Android and iPhone.
+2. Download the GPX file on your phone and open it with that app.
+3. In the app, download the offline map for Maharashtra while you are on wifi. Without it you will see the track but no trails or villages.
+4. Turn on airplane mode and check that the track and your location dot still show.
+
+The tracks were rebuilt along OpenStreetMap trails to match the plan. Each day comes within about 0.6 km of the plan, except Day 6, which is about 1 km longer. They are a backup. Where the trail on the ground or local advice says otherwise, follow that.
+
+## Good to know
+
+<!-- EDIT ME: add anything the group should know. -->
+
+**Shape of the trek**
+
+- The walking days are short, about 7 km on average. The hardest stretch is Days 5 to 8: four days in a row of 8 to 12 km with 450 to 780 m of climbing.
+- The climbing totals hide the descents. Most days drop 300 to 450 m between forts and climb back up, which is hard on knees. Poles help.
+- Days 1 and 2 are on Salher and Salota. Days 3 to 10 are one continuous walk from Saptashrungi Gad to the road below Indrai, with a drive between the two parts.
+
+**Roads and villages along the way**, for supplies or for leaving early:
+
+- Day 3: the start at Saptashrungi Gad
+- Day 4: a road between Markandeya and Jawlya
+- Day 5: Kanherwadi village, near the climb to Dhodap
+- Day 7: the NH752G highway between Kanchana and Koldher
+- Day 10: the road at the end
+
+## Still to decide
+
+<!-- EDIT ME: tick items off by changing [ ] to [x], add new ones, and write the answer next to them. -->
+
+- [ ] Days 1 and 2 both start at Waghambe village. Is Day 2 a second climb, or does it replace Day 1?
+- [ ] Day 9 ends just below Indrai. Camp at the base, or on the fort?
+- [ ] Where to sleep each night.
+- [ ] Where to find water each day.
+- [ ] Transport: to Waghambe, from Salher to Saptashrungi Gad, and home from the end of Day 10.
+- [ ] Dates.
+
+## Credits
+
+Photos: Wikimedia Commons contributors, each under the licence shown beside it. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright); terrain tiles © [OpenTopoMap](https://opentopomap.org) (CC BY-SA). Routes rebuilt with [BRouter](https://brouter.de).
